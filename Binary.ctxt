@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Binary
+comment1.params=
+comment1.target=void\ main()
+comment2.params=num\ base
+comment2.target=void\ toBinary(int,\ int)
+numComments=3

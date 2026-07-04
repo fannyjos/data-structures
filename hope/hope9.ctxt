@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=hope9
+comment1.params=
+comment1.target=void\ main()
+comment2.params=left\ right\ leader
+comment2.target=void\ join(int,\ int,\ int[])
+comment3.params=node\ leader
+comment3.target=int\ find(int,\ int[])
+numComments=4
